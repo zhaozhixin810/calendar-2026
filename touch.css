@@ -1,0 +1,27 @@
+/* Only the crowded mobile placements. */
+@media(max-width:650px){
+ .march .tree-note{translate:0 2.6cqw}
+ .may .story.cream{translate:-3cqw 0}
+ .may .story.mist:not(.fortune){translate:4cqw 0}
+ .october .meow{translate:3.5cqw 0}
+ .december .balloon-note{translate:1cqw 4cqw}
+ .december .escape{translate:0 2.8cqw}
+}
+@media(max-width:449px){
+ .april #d19 .photo{--w:76%;top:22%!important;bottom:41%}
+ .april #d19 .p1{--x:82%}
+ .april #d19 .p2{--x:160%}
+ .april #d19 :is(.p3,.p4){--w:114%;top:60%!important;bottom:3%}
+ .april #d19 .p3{--x:4%}
+ .april #d19 .p4{--x:121%}
+}
+@media(max-width:365px){
+ .feb #d17 .photo{width:64%;left:calc(var(--spot) + var(--n)*6% - 10%)}
+ .feb #d17 .p0{--n:0}
+ .feb #d17 .p1{--n:1}
+ .feb #d17 .p2{--n:2}
+ .feb #d17 .p3{--n:3}
+ .feb #d17 .p4{--n:4}
+ .feb #d19 .p0{left:-5%;width:65%}
+}
+@media(max-width:365px){.feb #d18 .photo{left:17%;right:3%}}

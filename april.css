@@ -1,0 +1,119 @@
+.april{background:#b99286;color:#402e2b;--paper:#dfb6ab;--wine:#83372e}
+.april main{
+ background:linear-gradient(120deg,#fae8d5a6,#dbb1a796),url(assets/pulp.svg) 0 0/320px 195px,var(--paper);
+ background-blend-mode:normal,soft-light,normal
+}
+.april h1,.april .week :is(:first-child,:last-child){color:var(--wine)}
+.april h1:after{border-color:#35575b}
+.april .num{background:#e7c0b5ec;pointer-events:none;z-index:5}
+.april .photo{inset:16% auto 5% var(--x,20%);width:var(--w,77%);filter:drop-shadow(1px 2px 1px #37252230)}
+.april .photo:before{width:38%;height:13%}
+.april .photo:nth-child(odd):before,.april #d1 .photo:before{background:linear-gradient(114deg,#fffbef88 20%,#fff6 29%,#75685a46 32%,#fff9 36%,#edeee680 72%,#fff8);transform:rotate(12deg);left:43%}
+.april #d4 button:before,.april #d12 button:before,.april #d21 button:before,.april #d29 button:before{background:#415452d1}
+.april #d6 button:before,.april #d18 .p2:before,.april #d22 button:before{background:#863f38c9}
+.april .day:has(.photo:hover,.photo:focus-visible){z-index:8}
+.april #d4 .photo{--x:-21%;--w:119%}
+.april #d6 .photo{--x:15%;--w:90%}
+.april #d12 .p1{--x:96%}
+.april #d18 .photo,.april #d25 .photo{--w:78%}
+.april :is(#d18,#d25) .p0{--x:-133%}
+.april :is(#d18,#d25) .p1{--x:-57%}
+.april :is(#d18,#d25) .p2{--x:19%}
+.april #d19 .photo{top:24%}
+.april #d19 .p0{--x:4%}
+.april :is(#d26,#d27,#d28,#d29,#d30) .photo{--w:69%;top:23%}
+.april #d26 .p0{--x:3%}
+.april #d26 .p1{--x:72%}
+.april #d26 .p2{--x:141%}
+.april #d27 .p0{--x:111%}
+.april #d27 .p1{--x:180%}
+.april #d28 .p0{--x:150%}
+.april #d28 .p1{--x:218%}
+.april #d29 .photo{--x:188%}
+.april #d30 .p0{--x:158%}
+.april #d30 .p1{--x:226%}
+.april .art svg{transform:none}
+.april .hand{font:3cqw/1 zhuo,pen,KaiTi;color:var(--wine)}
+.april .story{font-size:1.65cqw;line-height:1.35;text-align:center;z-index:4;padding:.46cqw .7cqw}
+.april .cream{--slip:#f1e2c4}
+.april .clay{--slip:#924c42;color:#fff4d8;transform:rotate(3deg)}
+.april .pine{--slip:#465b54;color:#fff6db}
+.april .live{font-size:clamp(10px,1.45cqw,16px)}
+.april .workbook header{background:#e6c0b3}
+.april #copy,.april #save{background:#743c32}
+.april .kitten{font-size:2.15cqw;transform:rotate(8deg)}
+.april #d4 img{object-position:50% 79%}
+.april #d19 .photo{--w:47%}
+.april :is(#d20,#d21,#d22) .photo{top:24%}
+.april #d19 .p1{--x:50%}
+.april #d19 .p2{--x:96%}
+.april #d19 .p3{--x:142%}
+.april #d19 .p4{--x:188%}
+.april :is(#d20,#d21,#d22) .photo{--w:74%}
+.april #d20 .photo{--x:140%}
+.april #d21 .photo{--x:113%}
+.april #d22 .photo{--x:86%}
+.april #d20 .photo:before,.april #d21 .photo:before,.april #d22 .photo:before{background:#344b47dd}
+@media(max-width:650px){
+ :is(.march,.april) .index a{font-size:3.35cqw;margin-right:1.5cqw}
+ :is(.march,.april) .index{white-space:nowrap;font-size:3.3cqw}
+ .april .photo{top:26%!important;bottom:8%;--x:9%;--w:87%}
+ .april .story{font-size:2.9cqw;padding:.8cqw 1cqw}
+ .april footer{font-size:2.95cqw}
+ .april .hand{font-size:4.2cqw}
+}
+
+@media(max-width:650px){
+ .april .kitten{font-size:3.3cqw;width:9%!important;top:26%!important}
+ .april #d4 .photo{--x:-21%;--w:119%;top:31%!important;bottom:15%}
+ .april .art.hand:not(.kitten){white-space:nowrap}
+}
+.april #d19 .p2 img{object-position:72% center}
+.april #d26 .p2 img{object-position:center 36%}
+.april #d4 img{object-position:50% 82%}
+@media(max-width:650px){
+ .april #d19 .p2 img{object-position:70% center}
+ .april .kitten{left:72%!important}
+ .april #d4 .photo{top:35%!important;bottom:19%}
+ .april #d27 .p0 img{object-fit:contain;background:#25191c}
+}
+@media(min-width:651px){
+ .april #d20 img{object-position:50% 73%}
+ .april #d21 img{object-position:50% 57%}
+}
+.april .outtakes{
+ background:#803d34 url(assets/pulp.svg);background-blend-mode:soft-light;
+ font:clamp(12px,1.7cqw,17px) zhuo,type,SimSun,serif;color:#fff2d6;
+ padding:.55em 1em;transform:rotate(-3deg);box-shadow:0 2px #f8e3c5,0 3px #74433750;
+ position:relative
+}
+.outtakes:before{content:'';position:absolute;top:-12%;left:35%;width:34%;height:23%;background:#e6cf99b8;transform:rotate(6deg)}
+.outtakes:hover{transform:rotate(-1deg) translateY(-2px)}
+body:has(.flipbook[open]){overflow:hidden}
+dialog.flipbook{
+ width:min(92vw,560px,82svh);padding:0;border:0;background:none;box-shadow:none;
+ color:#fff0d9;overflow:visible;max-height:none;animation:none
+}
+.flipbook::backdrop{background:#251914d9;backdrop-filter:blur(5px)}
+.flipbook header,.flipbook nav{padding:0;margin:0;font:16px zhuo,type,SimSun,serif;height:min(10svh,64px)}
+.flipbook header button{font:30px Arial;min-width:42px;min-height:42px}
+.flipbook nav button{min-height:42px;padding:0 .4em}
+.flipbook button:hover{text-decoration:underline;text-underline-offset:4px}
+.flipbook .rack{position:relative;height:min(72svh,124vw,700px);perspective:1500px;touch-action:pinch-zoom;isolation:isolate;
+ background:#b69d79;box-shadow:0 4px #cdbba1,0 6px #8c7864,0 9px #e7d6ba,0 16px 34px #0005;margin:10px 0}
+.rings{position:absolute;z-index:4;top:-12px;left:8%;width:84%;height:27px;pointer-events:none;
+ background:radial-gradient(ellipse 3px 13px at 50% 50%,#e5dcd1 10%,#695449 65%,transparent 90%) 0 0/6.25% 100%,
+ radial-gradient(circle at 50% 80%,#322c29 3px,transparent 4px) 0 0/6.25% 100%}
+.rack :is(.leaf,.past){position:absolute;inset:0;background:#fff1d8 url(assets/pulp.svg);background-blend-mode:soft-light;transform-origin:top;backface-visibility:hidden;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:24px 4% 0;color:#45352c}
+.print-area{min-height:0;display:grid;place-items:center;background:#eddfc9;grid-template-rows:100%;grid-template-columns:100%}
+.print-area>*{width:100%;height:100%;object-fit:contain}
+.leaf-info{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:clamp(52px,9svh,82px)}
+.leaf-info strong{font:clamp(28px,5svh,46px) pen;color:#87372b;white-space:nowrap;transform:rotate(-5deg)}
+.leaf-info button{font:clamp(14px,2svh,18px)/1.4 zhuo,type,SimSun,serif;text-align:right;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-height:500px){dialog.flipbook{width:80vw}.flipbook .rack{height:65svh}.leaf-info{min-height:36px}.flipbook header,.flipbook nav{font-size:14px}}
+.april main:not(.workbook) footer{position:relative}
+.april .outtakes{position:absolute;right:0;bottom:-.5em}
+.april main:not(.workbook) footer:after{content:'';width:8em}
+@media(max-width:650px){.april .outtakes{bottom:-.8em}}
+
+.april #d12 .num,.april #d13 .num,.april #d17 .num{top:14%}

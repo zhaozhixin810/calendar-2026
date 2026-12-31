@@ -1,0 +1,122 @@
+.june{color:#263c57;background:#c9ac67;--blue:#254979;--melon:#aa4437}
+.june main{background:linear-gradient(105deg,#ffe5a394,#edc7749e),url(assets/pulp.svg) 0 0/290px 176px,#f3d486;background-blend-mode:normal,soft-light,normal}
+.june h1,.june .hand{color:var(--blue)}
+.june h1:after{border-color:var(--melon)}
+.june #lines path{stroke:#2a4975;opacity:.82}
+.june .num{z-index:6;color:#243d61;background:#f8dc94df;pointer-events:none}
+.june .photo{inset:var(--t,13%) auto auto var(--x,18%);width:var(--w,79%);height:var(--h,82%);filter:drop-shadow(1px 2px 1px #4b30263d)}
+.june .photo:before{left:34%;width:42%;height:13%;background:repeating-linear-gradient(95deg,#305479d9 0 2px,#345983d9 2px 3px)}
+.june :is(#d4,#d10,#d16,#d21,#d30) .p0:before,.june #d19 .p1:before{background:linear-gradient(115deg,#fff6 24%,#fff8 34%,#85877c73 37%,#fff9 41%,#fff6 46%,#fff8);transform:rotate(11deg);left:45%}
+.june #d6 button:before,.june #d17 .p1:before,.june #d12 button:before,.june #d24 button:before{background:repeating-linear-gradient(87deg,#bb533edb 0 2px,#aa4435d7 2px 3px)}
+.june .day:has(.photo:hover,.photo:focus-visible){z-index:8}
+.june #d4 .p0{--x:-82%;--w:93%}
+.june #d4 .p1{--x:10%;--w:93%}
+.june #d4 .p0 img{object-position:center 77%}
+.june #d6 img{object-position:center 38%}
+.june #d7 .photo{--w:104%}
+.june :is(#d16,#d17,#d18,#d19,#d20) .photo{--x:var(--j);--w:72%;--t:24%;--h:72%}
+.june #d16 .p0{--j:-196%}
+.june #d16 .p1{--j:-126%}
+.june #d16 .p2{--j:-56%}
+.june #d17 .p0{--j:-76%}
+.june #d17 .p1{--j:-6%}
+.june #d18 .p0{--j:3%}
+.june #d19 .p0{--j:-18%}
+.june #d19 .p1{--j:52%}
+.june #d20 .p0{--j:29%;--w:68%}
+.june .live{font-size:clamp(11px,1.45cqw,16px)}
+.june .day .photo:focus-visible{outline:3px solid #98442e}
+.june .art svg{transform:none}
+.june .hand{font-family:zhuo,pen,cursive}
+.june .story{font-size:1.8cqw;text-align:center;line-height:1.27;z-index:4;padding:.52cqw .78cqw}
+.june .milk{--slip:#f6e6c8;color:#3e342b}
+.june .blue{--slip:#3f5b71;color:#fff1cd;transform:rotate(2deg)}
+.june .coral{--slip:#aa5244;color:#fff3d6;transform:rotate(-3deg)}
+.june .workbook header{background:#f2d48c}
+.june .workbook label{color:#263e5f}
+.june #copy,.june #save{background:var(--blue)}
+@media(max-width:650px){
+ .may .index a{font-size:3.35cqw;margin-right:1.5cqw}
+ .may .index{white-space:nowrap;font-size:3.3cqw}
+ .june .day .photo{--t:26%;--h:69%}
+ .june .photo{--x:7%;--w:88%}
+ .june .story{font-size:3cqw;padding:1cqw}
+ .june .hand{font-size:4.1cqw}
+}
+.june #d10 .photo{--x:-15%;--w:111%;--t:21%;--h:74%}
+.june #d11 img{object-position:center 62%}
+.june #d13 img{object-position:center 70%}
+.june #d16 .p0 img{object-position:center 56%}
+.june #d16 .p1 img{object-position:62% center}
+@media(max-width:650px){
+ .june #d10 .photo{--x:-15%;--w:112%}
+ .june #d10 img{object-position:55% center}
+}
+.june #d16 .p2 img{object-position:55% 35%}
+.june #d17 .p0 img{object-position:47% 25%}
+.june #d18 img{object-position:center 68%}
+.june #d19 .p1 img{object-position:center 15%}
+.june #d21 .photo{--w:85%;--x:12%}
+.june #d21 img{object-position:center 70%}
+.june #d24 .photo{--x:-74%;--w:145%;--t:26%;--h:70%}
+.june #d24 img{object-position:61% 65%}
+.june #d30 .photo{--w:87%}
+.june #d30 img{object-position:center 75%}
+@media(max-width:650px){
+ .june #d24 .photo{--x:-75%;--w:126%}
+}
+
+.june #d17 .p0{--j:-86%}
+.june #d17 .p1{--j:-16%}
+.june #d18 .p0{--j:-46%;--w:70%}
+.june #d19 .p0{--j:-74%;--w:81%}
+.june #d19 .p1{--j:6%;--w:70%}
+.june #d20 .p0{--j:-20%;--w:117%}
+.june #d20 img{object-position:center 69%}
+.june #d10 img{object-position:56% 58%}
+.june #d11 img{object-position:center 27%}
+.june #d13 img{object-position:center 78%}
+.june #d21 img{object-position:center 73%}
+@media(max-width:650px){
+ .june #d20 .p0{--h:48%;--t:33%}
+ .june #d19 .p0{--h:52%;--t:32%}
+ .june #d19 .p0 img,.june #d20 img{object-fit:contain;background:#f8ecd3}
+ .june .story.blue,.june .story.coral,.june .story.milk{font-size:2.8cqw}
+}
+.june #d4 .p0{--x:-156%;--w:99%}
+.june #d4 .p1{--x:-58%;--w:101%}
+.june #d4 .photo{--t:21%;--h:75%}
+.june .june-art{z-index:3}
+.june .bowl svg,.june .mic svg,.june .horse svg{filter:drop-shadow(1px 1px 0 #fff2cf)}
+.june .story{transform-origin:center}
+.june .ice{transform:rotate(-4deg)}
+.june .arrival{transform:rotate(3deg)}
+.june .album-note{transform:rotate(-5deg)}
+.june .stage{transform:rotate(4deg)}
+.june .breakup{transform:rotate(-4deg)}
+.june .pony{transform:rotate(3deg)}
+@media(max-width:650px){
+ .june .ice{left:62%!important;top:11%!important;width:16%!important}
+ .june .bowl{top:5%!important;left:55%!important;width:12%!important}
+ .june .mic{left:78%!important;top:9%!important;width:13%!important}
+ .june .grad{top:30%!important}
+ .june .stage{top:27%!important;left:59%!important;width:15%!important}
+ .june .arrival{top:55%!important;width:16%!important}
+ .june .breakup{top:57%!important}
+ .june .camera{top:68%!important}
+ .june .album-note{top:71%!important;left:48%!important}
+ .june .pony{top:77%!important}
+ .june .horse{top:70%!important;width:10%!important}
+}
+
+.june #d22 .num{left:4%;top:39%}
+.june #d27 .num{left:76%;top:33%}
+.june :is(#d28,#d29) .num{top:22%}
+.june #d5 .num{left:29%}
+@media(max-width:650px){
+ .june #d22 .num{top:26%;left:6%}
+ .june #d27 .num{left:72%;top:25%}
+ .june :is(#d28,#d29) .num{top:23%}
+ .june .camera{top:71%!important}
+ .june .ice{font-size:2.6cqw!important}
+}

@@ -1,0 +1,112 @@
+.september{background:#884533;color:#fff4d7}
+.september main{background:linear-gradient(107deg,#b6533082,#93392673),url(assets/pulp.svg) 0 0/310px 178px,#b55b3c;background-blend-mode:normal,soft-light,normal}
+.september h1,.september .hand,.september .week :is(:first-child,:last-child),.september .index i,.september footer a,.september .workbook a{color:#ffe49d}
+.september h1:after{border-color:#fff0b7}
+.september #lines path{stroke:#fff1cc;opacity:.78}
+.september .num{color:#fff3d2;background:#aa502fe0;z-index:6;pointer-events:none}
+.september .photo{inset:var(--t,16%) auto auto var(--x,12%);width:var(--w,85%);height:var(--h,81%);filter:drop-shadow(1px 2px 1px #4f211d44)}
+.september .photo:before{width:36%;height:14%;left:35%;background:repeating-linear-gradient(94deg,#d8bf99cc 0 2px,#efdbb8ca 2px 3px)}
+.september :is(#d1,#d9,#d15,#d22,#d29) button:before,.september .p1:before{background:linear-gradient(112deg,#fff5 23%,#fff9 33%,#8883 38%,#fffc 41%,#fff6 46%,#fff8);transform:rotate(12deg);left:47%}
+.september :is(#d8,#d14,#d25,#d30) .p0:before,.september .p2:before{background:repeating-linear-gradient(86deg,#355445db 0 3px,#263d36cf 3px 4px);transform:rotate(-10deg)}
+.september .story{font-size:1.68cqw;line-height:1.23;text-align:center;padding:.48cqw .8cqw}
+.september .milk{--slip:#f2e2c1;color:#4b3329}
+.september .pine{--slip:#365249;color:#fff1d4;transform:rotate(3deg)}
+.september .mist{--slip:#bed1bf;color:#223b38;transform:rotate(-3deg)}
+.september .art svg{transform:none}
+.september dialog,.september #cards article{color:#483326}
+.september #save,.september #copy,.september .workbook header{background:#943f27}
+.september :is(#d13,#d14,#d15,#d16,#d17) button{--x:var(--offset);--w:95%;--t:22%;--h:74%}
+.september #d13 .p0{--offset:2%}
+.september #d13 .p1{--offset:94%}
+.september #d13 .p2{--offset:187%;--w:108%}
+.september #d14 .p0{--offset:201%}
+.september #d15 .p0{--offset:205%}
+.september #d16 .p0{--offset:206%}
+.september #d17 .p0{--offset:209%;--w:89%}
+.september #d22 img{object-position:55% 77%}
+.september #d25 .p0{--x:-168%}
+.september #d25 .p1{--x:-85%}
+.september #d25 .p2{--x:-2%}
+.september #d29 button{--x:-25%;--w:127%}
+.september #d30 .p0{--x:6%}
+.september #d30 .p1{--x:89%}
+@media(max-width:650px){
+ .september .photo{--t:21%;--h:74%}
+ .september .story{font-size:2.8cqw;padding:.88cqw}
+ .september .hand{font-size:4cqw}
+ .september #d13 .p2{--h:48%;--t:32%}
+ .september #d29 button{--h:48%;--t:33%;--x:-44%;--w:145%}
+}
+.september #d9 img{object-position:72% 69%}
+.september #d5 img{object-position:center 57%}
+.september #d15 img{object-position:center 66%}
+.september #d17 img{object-position:center 54%}
+.september #d30 .p1{--w:112%}
+.september :is(#d13,#d14,#d15,#d16,#d17) .num{top:1%}
+.september #d22 .num{top:18%}
+.september #d22 button{--t:22%;--h:77%}
+@media(max-width:650px){
+ .september #d9 button{--w:109%;--x:0%;--h:65%;--t:26%}
+ .september .ticket{left:58%!important;top:28%!important}
+ .september #d30 .p1{--h:55%;--t:30%}
+}
+.september #d1 img{object-position:50% 30%}
+.september #d13 .p0 img{object-position:center 26%}
+.september #d13 .p2 img{object-position:center 64%}
+.september #d13 .p2{--h:66%}
+.september #d23 .num{top:15%}
+.september .hand{font-size:2.6cqw}
+@media(max-width:650px){
+ .september #d13 .p2{--h:48%}
+ .september .birthday{top:10%!important}
+ .september .candles{top:4%!important}
+ .september .tickets{top:32%!important;left:58%!important}
+ .september .ticket{top:24%!important}
+ .september .hand{font-size:3.7cqw}
+ .september .yqq{width:18%!important;left:25%!important}
+}
+.september .print-note{font-size:1.58cqw}
+.september #d13 .p2 img{object-position:50% 60%}
+.september #d9 button{--x:5%;--w:87%}
+.september #d9 img{object-position:70% 66%}
+.september #d22 .num{top:15%}
+.september #d22 button{--x:11%;--w:81%}
+.september .tickets{font-size:1.61cqw}
+@media(max-width:650px){
+ .september .print-note,.september .tickets{font-size:2.58cqw}
+ .september #d9 button{--x:0%;--w:104%}
+ .september .tickets{left:58%!important}
+ .september .ticket{left:59%!important}
+ .september .bloom{top:75%!important}
+ .september .hand{left:43%!important}
+ .september #d26 button{--h:54%;--t:30%;--w:99%;--x:0%}
+}
+/* One birthday spread, with each photograph linked to its own day. */
+.september #d5 .celebrate{--x:-235%;--w:104%;--t:22%;--h:76%;--a:-3deg!important}
+.september #d8 .celebrate{--x:261%;--w:100%;--t:-78%;--h:76%;--a:2deg!important}
+.september #d13 .celebrate{--offset:557%;--w:140%;--t:-178%;--h:76%;--a:-2deg!important}
+.september .party-date{position:absolute;left:0;bottom:0;background:#fff1cf;color:#472c22;font:1.35cqw/1.1 type;padding:.14em .34em;pointer-events:none}
+.september .birthday{top:19%!important}
+.september .candles{top:6%!important}
+.september :is(#d11,#d12) .num{top:36%}
+.september #d13 .p1{--w:112%}
+.september #d14 .p0{--offset:141%;--w:117%}
+.september #d15 .p0{--offset:154%;--w:116%}
+.september #d16 .p0{--offset:166%;--w:119%}
+.september #d17 .p0{--offset:182%;--w:116%}
+.september .memory,.september .bread{font-size:1.57cqw}
+.september #d25 .num{top:21%}
+@media(max-width:650px){
+ .september .party-date{font-size:2.45cqw}
+ .september #d13 .celebrate{--h:58%;--t:-168%}
+ .september .memory,.september .bread{font-size:2.45cqw}
+ .september .memory{top:12%!important}
+ .september .candles{top:8%!important}
+ .september .trip{top:33%!important}
+ .september .return{left:71%!important}
+}
+
+.september #d30 .num{top:21%}
+.september .bread{top:57%!important}
+.september .room{font-size:1.55cqw}
+@media(max-width:650px){.september .room{font-size:2.4cqw}.september .stew{width:12%!important}}

@@ -1,0 +1,104 @@
+.august{background:#132939;color:#faf0d6}
+.august main{background:linear-gradient(110deg,#1e395c8c,#152d4691),url(assets/pulp.svg) 0 0/302px 176px,#284966;background-blend-mode:normal,soft-light,normal}
+.august h1,.august .hand,.august .week :is(:first-child,:last-child),.august .index i,.august footer a,.august .workbook a{color:#ffcd88}
+.august h1:after{border-color:#ef9a77}
+.august #lines path{stroke:#f6ebcf;opacity:.76}
+.august .num{color:#fff3d2;background:#223e59de;z-index:6;pointer-events:none}
+.august .photo{inset:var(--t,17%) auto auto var(--x,7%);width:var(--w,89%);height:var(--h,80%);filter:drop-shadow(1px 2px 1px #11203144)}
+.august .photo:before{width:36%;height:14%;left:35%;background:repeating-linear-gradient(94deg,#d8bf99cc 0 2px,#efdbb8ca 2px 3px)}
+.august :is(#d1,#d9,#d19,#d28) button:before,.august .p1:before{background:linear-gradient(112deg,#fff5 23%,#fff9 33%,#8883 38%,#fffc 41%,#fff6 46%,#fff8);transform:rotate(12deg);left:47%}
+.august :is(#d7,#d11,#d15,#d30) .p0:before{background:repeating-linear-gradient(85deg,#a14c3ccd 0 3px,#b75e48db 3px 4px);transform:rotate(-10deg)}
+.august #d2 .p0{--w:60%;--x:4%}
+.august #d2 .p0 img{object-position:center 19%}
+.august #d2 .p1{--w:87%;--x:62%}
+.august #d9 .photo{--x:2%;--w:116%;--h:91%;--t:8%}
+.august #d10 .photo{--x:19%;--w:82%}
+.august #d11 .photo{--w:73%}
+.august #d15 .p0{--x:-86%;--w:94%}
+.august #d15 .p1{--x:5%;--w:92%}
+.august #d19 .photo{--w:126%;--x:-6%;--t:9%;--h:89%}
+.august #d30 .p0{--x:5%}
+.august #d30 .p1{--x:92%;--w:121%}
+.august .story{font-size:1.72cqw;line-height:1.23;text-align:center;padding:.5cqw .8cqw}
+.august .sand{--slip:#ede0bf;color:#383344}
+.august .rust{--slip:#af5749;color:#fff1d4;transform:rotate(3deg)}
+.august .surf{--slip:#b5cfc6;color:#223b48;transform:rotate(-3deg)}
+.august .art svg{transform:none}
+.august dialog,.august #cards article{color:#24374a}
+.august #save,.august #copy,.august .workbook header{background:#254260}
+@media(max-width:650px){
+ .august .photo{--t:22%;--h:74%}
+ .august #d2 .p0{--w:76%}
+ .august #d2 .p1{--x:78%}
+ .august #d9 .photo{--w:137%;--t:29%;--h:52%}
+ .august #d10 .photo{--x:38%;--w:83%}
+ .august #d11 .photo{--x:22%;--w:85%}
+ .august #d19 .photo{--w:151%;--x:-20%;--t:25%;--h:63%}
+ .august #d30 .p1{--w:145%;--t:29%;--h:58%}
+ .august .story{font-size:2.82cqw;padding:.85cqw}
+ .august .hand{font-size:3.9cqw}
+}
+.august #d1 img{object-position:50% 68%}
+.august #d7 img{object-position:50% 43%}
+.august #d8 img{object-position:50% 56%}
+.august #d11 img{object-position:50% 44%}
+.august #d29 img{object-position:50% 71%}
+.august #d30 .p0{--w:107%}
+.august #d30 .p1{--x:110%}
+.august .pot{left:33%!important}
+.august .hand{font-family:pen,cursive}
+@media(max-width:650px){
+ .august .film{top:8%!important}
+ .august .birthday{top:47%!important}
+ .august .pot{left:36%!important}
+}
+.august #d15 .p0{--x:-196%;--w:85%}
+.august #d15 .p1{--x:-112%;--w:86%}
+.august #d8 img{object-position:50% 32%}
+.august #d8 .photo{--x:17%;--w:76%;--h:91%;--t:6%}
+.august .wish,.august .breeze,.august .birthday{font-size:1.52cqw}
+.august #d17 .num,.august #d16 .num,.august #d18 .num{top:0}
+.august #d19 .photo{--x:4%;--w:112%;--t:22%;--h:76%}
+.august .balcony{top:56%!important}
+.august .laundry{left:23%!important}
+@media(max-width:650px){
+ .august .wish,.august .breeze,.august .birthday{font-size:2.44cqw}
+ .august .birthday{top:53%!important}
+ .august .wish{top:38%!important}
+ .august .cake{top:61%!important}
+ .august #d8 .photo{--x:5%;--w:91%;--h:79%;--t:19%}
+ .august #d9 .photo{--t:26%;--h:66%}
+ .august .laundry{top:31%!important}
+}
+@media(min-width:651px){
+ .august .birthday,.august .breeze{top:55%!important;font-size:1.43cqw;padding:.33cqw .5cqw}
+ .august .cake{top:61%!important;width:5.5%!important}
+ .august .breeze{left:17.7%!important;width:15%!important}
+ .august .balcony{left:33%!important;width:9%!important}
+ .august .moon{top:5%!important;width:9%!important}
+}
+.august .wish{left:81.8%!important;top:34%!important;transform:rotate(-2deg)}
+.august #d15 .num{top:76%;left:73%}
+.august #d15 .p1{--x:-112%;--w:86%}
+.august .film{left:62%!important}
+@media(max-width:650px){
+ .august .balcony{top:59%!important;left:34%!important}
+ .august .wish{top:34.2%!important}
+ .august .cinema{top:5%!important}
+}
+.august :is(.early,.rainbow,.friendship,.chicken,.captain,.bubbles){font-size:1.53cqw}
+@media(max-width:650px){
+ .august :is(.early,.rainbow,.friendship,.chicken,.captain,.bubbles){font-size:2.42cqw}
+ .august .early{top:9%!important}
+ .august .captain{top:26%!important}
+ .august .bubbles{left:83%!important}
+}
+.august :is(.friendship,.chicken){top:48.5%!important}
+.august .friendship{left:58%!important;width:10%!important}
+.august :is(#d20,#d21) .num{top:39%}
+@media(max-width:650px){
+ .august .captain{top:30%!important}
+ .august .friendship{width:11%!important}
+ .august .friendship,.august .chicken{font-size:2.3cqw;padding:.7cqw .45cqw}
+ .august :is(#d20,#d21) .num{top:28%}
+}

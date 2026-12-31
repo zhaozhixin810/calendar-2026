@@ -1,0 +1,8 @@
+.postmark{top:47%;right:-8px;opacity:.65;background:repeating-linear-gradient(10deg,transparent 0 3px,#344b622a 3px 4px);mask-image:radial-gradient(ellipse,#000 67%,#000b 78%,#000 90%)}
+.weekday{color:#fff2d6;opacity:.8;font-size:10px}
+.snapshot .photo{filter:drop-shadow(1px 3px 2px #172a2b60)}
+.snapshot .photo img{clip-path:polygon(0 0,100% 0,100% 96%,97% 98%,94% 96.5%,91% 98.4%,87% 97%,83% 99%,79% 97.6%,75% 98.8%,70% 97.2%,65% 99%,60% 97.4%,55% 98.5%,51% 97%,46% 99%,42% 97.5%,38% 98.7%,34% 97%,30% 98.6%,25% 97.2%,20% 99%,15% 97.5%,10% 98.5%,5% 97%,0 98%)}
+.hand-note{font:italic clamp(10px,1.3vw,16px)/1.1 "Segoe Print","Comic Sans MS",cursive;color:#f4e7cd;position:absolute;z-index:4;pointer-events:none;white-space:nowrap}
+.swing .hand-note{right:3%;top:51%;transform:rotate(-13deg)}
+.snapshot .hand-note{right:-5%;top:68%;transform:rotate(-18deg)}
+.caption{font-weight:400;text-shadow:.35px .35px #fff1d844}

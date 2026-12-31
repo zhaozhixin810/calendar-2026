@@ -1,0 +1,97 @@
+.july{background:#9b94b1;color:#362e46}
+.july main{background:linear-gradient(116deg,#e5dce855,#b2b2dc66),url(assets/pulp.svg) 0 0/286px 171px,#cbc4db;background-blend-mode:normal,soft-light,normal}
+.july h1,.july .hand,.july .week span:is(:first-child,:last-child){color:#91382f}
+.july h1:after{border-color:#665174}
+.july #lines path{stroke:#443851;opacity:.8}
+.july .num{background:#d6cde6e0;color:#332e49;pointer-events:none;z-index:6}
+.july .photo{inset:var(--t,16%) auto auto var(--x,14%);width:var(--w,84%);height:var(--h,81%);filter:drop-shadow(1px 2px 1px #3f304733)}
+.july .photo:before{width:39%;height:13%;left:38%;background:repeating-linear-gradient(94deg,#394668d9 0 2px,#33405cd9 2px 3px)}
+.july :is(#d4,#d12,#d25) .photo:before,.july .p1:before,.july .p4:before{background:linear-gradient(105deg,#fff5 23%,#fff9 33%,#8883 38%,#fffc 41%,#fff6 46%,#fff9);transform:rotate(10deg);left:44%}
+.july :is(#d13,#d20,#d30) .photo:before,.july .p2:before{background:repeating-linear-gradient(86deg,#b4604fcf 0 3px,#a45747d7 3px 4px);transform:rotate(-9deg)}
+.july #d4 .photo{--x:-17%;--w:117%}
+.july #d5 .photo{--w:91%;--t:22%;--h:73%}
+.july #d5 .p0{--x:4%}
+.july #d5 .p1{--x:91%}
+.july #d5 .p2{--x:178%}
+.july #d5 .p3{--x:265%}
+.july #d5 .p4{--x:352%}
+.july #d18 .photo{--w:90%;--t:21%;--h:75%}
+.july #d18 .p0{--x:-164%}
+.july #d18 .p1{--x:-78%}
+.july #d18 .p2{--x:8%}
+.july #d19 .p0{--x:3%}
+.july #d19 .p1{--x:83%}
+.july #d20 .photo{--x:71%;--w:93%}
+.july #d30 .photo{--w:107%;--x:6%}
+.july .story{font-size:1.75cqw;line-height:1.27;text-align:center;padding:.53cqw .82cqw;transform-origin:center}
+.july .cream{--slip:#efe2c5;color:#473646}
+.july .plum{--slip:#59455b;color:#fff3db;transform:rotate(2deg)}
+.july .sage{--slip:#b2c7ba;color:#283a40;transform:rotate(-3deg)}
+.july .art svg{transform:none}
+.july .workbook header{background:#d6cde6}
+.july .workbook label{color:#382c43}
+@media(max-width:650px){
+ .july .photo{--x:6%;--w:91%;--h:72%;--t:23%}
+ .july .story{font-size:2.85cqw;padding:.85cqw}
+ .july .hand{font-size:3.9cqw}
+}
+.july #d4 button{container-type:size}
+.july #d4 img{position:absolute;left:50%;top:50%;width:100cqh;height:100cqw;transform:translate(-50%,-50%) rotate(-90deg)}
+.july #d30 img{object-position:50% 26%}
+.july #d18 .p1 img{object-position:center 42%}
+.july #d18 .p2 img{object-position:center 42%}
+@media(max-width:650px){
+ .july .tea,.july .cake{top:34%!important;font-size:2.6cqw}
+}
+.july .shelf{--slip:#435979;color:#fff3de;transform:rotate(-3deg)}
+.july #d12 .photo,.july #d13 .photo{--t:23%;--h:74%}
+.july #d13 .photo{--x:75%;--w:85%}
+.july #d19 .photo,.july #d20 .photo{--t:21%;--h:75%}
+.july .july-art{z-index:5!important}
+.july #d5 .p0 img{object-position:55% 34%}
+.july #d18 .p0 img{object-position:31% 17%}
+@media(max-width:650px){
+ .july #d5 .p0{--w:118%;--h:58%;--x:2%}
+ .july #d5 .p1{--x:116%}
+ .july #d5 .p2{--x:201%}
+ .july #d5 .p3{--x:287%}
+ .july #d5 .p4{--x:373%}
+}
+
+.july #d25 .photo{--w:58%;--x:26%;--h:96%;--t:3%}
+.july #d25 img{object-position:31% 68%}
+@media(max-width:650px){
+ .july #d25 .photo{--w:91%;--x:6%;--h:80%;--t:18%}
+ .july #d5 .p0{--w:130%;--h:49%;--t:30%}
+ .july #d5 .p0 img{object-position:58% 40%}
+ .july #d19 .p1{--w:104%}
+ .july #d20 .photo{--x:83%}
+}
+@media(max-width:650px){
+ .july #d5 .p0{--w:136%;--x:1%;--h:49%;--t:30%}
+ .july #d5 .p1{--w:155%;--x:134%;--h:51%;--t:29%}
+ .july #d5 .p2{--x:284%;--w:81%}
+ .july #d5 .p3{--x:361%;--w:81%}
+ .july #d5 .p4{--x:439%;--w:89%}
+ .july .cloud{left:75%!important;top:25%!important}
+}
+.july #d5 .p1 img{object-position:50% 92%}
+@media(max-width:650px){
+ .july #d5 .p4{--h:48%;--t:21%}
+ .july .cloud{left:76%!important}
+}
+.july :is(.postcard,.group,.reach,.spark,.race,.pork){font-size:1.58cqw}
+.july :is(#d27,#d28) .num{top:24%}
+@media(max-width:650px){
+ .july :is(.postcard,.group,.reach,.spark,.race,.pork){font-size:2.56cqw}
+ .july .group{left:20%!important}
+ .july .reach{left:39%!important}
+ .july .spark{top:50%!important}
+ .july .race{left:13%!important}
+ .july .pork{left:40%!important;top:71%!important}
+}
+@media(max-width:650px){
+ .july .july-art:has(+ .postcard){top:7%!important}
+ .july .pork{white-space:nowrap;font-size:2.4cqw}
+ .july .race{width:21%!important;left:11%!important;white-space:nowrap;font-size:2.4cqw}
+}

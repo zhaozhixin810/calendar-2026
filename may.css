@@ -1,0 +1,63 @@
+.may{background:#233e39;color:#f9efce}
+.may main{background:linear-gradient(110deg,#315952ad,#244740a6),url(assets/pulp.svg) 0 0/320px 180px,#376159;background-blend-mode:normal,soft-light,normal}
+.may h1,.may .week :is(:first-child,:last-child),.may .index i,.may footer a,.may .workbook a{color:#ffe390}
+.may h1:after{border-color:#f5c3aa}
+.may #lines path{stroke:#f6e6c4;opacity:.73}
+.may .num{color:#fff1c8;background:#335a52e6;z-index:6;pointer-events:none}
+.may .photo{inset:var(--t,18%) auto auto var(--x,16%);width:var(--w,83%);height:var(--h,79%);filter:drop-shadow(1px 2px 1px #13292577)}
+.may .photo:before{height:15%;width:39%;left:35%}
+.may .photo:nth-child(odd):before,.may #d28 button:before{background:linear-gradient(120deg,#dce6df7a,#fff9 35%,#8884 40%,#eee8 44%,#fff5);transform:rotate(12deg)}
+.may #d8 .p0:before,.may #d16 .p1:before,.may #d31 button:before{background:repeating-linear-gradient(92deg,#a85238db 0 2px,#c36b53d4 2px 4px)}
+.may .day:has(.photo:hover,.photo:focus-visible){z-index:8}
+.may #d1 .photo{--w:85%;--t:11%;--h:86%}
+.may #d1 .p0{--x:-204%}
+.may #d1 .p1{--x:-121%}
+.may #d1 .p2{--x:-38%}
+.may #d1 .p1 img{object-position:50% 38%}
+.may #d1 .p2 img{object-position:50% 54%}
+.may #d2 .photo{--w:76%;--x:23%;--t:7%;--h:96%}
+.may #d2 img{object-position:50% 62%}
+.may #d8 .p0,.may #d16 .p0{--x:-70%}
+.may #d8 .p1,.may #d16 .p1{--x:12%}
+.may #d16 .photo{--h:116%;--t:23%}
+.may #d26 .photo,.may #d28 .photo{--h:129%;--t:-31%}
+.may #d31 .photo{--w:108%;--x:20%}
+.may .live{font-size:clamp(11px,1.45cqw,16px)}
+.may .art svg{transform:none}
+.may .story{font-size:1.75cqw;line-height:1.28;padding:.5cqw .75cqw;z-index:4;text-align:center}
+.may .cream{--slip:#e6dabd;color:#3e3730}
+.may .clay{--slip:#b96450;color:#fff5da;transform:rotate(2deg)}
+.may .mist{--slip:#b2c9c0;color:#203e39;transform:rotate(3deg)}
+.may .hand{color:#ffe390;font-family:zhuo,pen,cursive}
+.may dialog{color:#30392f}
+.may #save,.may #copy{background:#335a52}
+.may .workbook header{background:#335a52}
+.may #cards article{color:#233e39}
+.may .workbook label{color:#23403a}
+@media(max-width:650px){
+ .may .photo,.may #d1 .photo,.may #d2 .photo{--t:24%;--h:72%}
+ .may #d16 .photo{--h:90%}
+ .may #d26 .photo,.may #d28 .photo{--h:91%;--t:6%}
+ .may .story{font-size:3cqw;padding:.85cqw 1cqw}
+ .may .hand{font-size:4.5cqw}
+ .may .art svg{transform:scale(1.12)}
+}
+.may #d16 .photo{--t:28%;--h:74%}
+.may #d16 .p0 img{object-position:50% 67%}
+.may #d16 .p1 img{object-position:50% 27%}
+.may #d28 img{object-position:50% 90%}
+.may #d31 .photo{--w:165%;--x:22%;--h:90%;--t:7%}
+.may #d31 img{object-position:50% 64%}
+.may #d1 .p1 img{object-position:50% 43%}
+@media(max-width:650px){
+ .may #d31 .photo{--t:17%;--h:78%}
+ .may #d16 .p1{--w:98%;--x:0%}
+ .may #d16 .p0{--x:-81%}
+ .may #d16 .p1 img{object-position:33% 50%}
+ .may #d16 .photo{--h:68%}
+ .may .hand{font-size:3.9cqw}
+}
+
+.may #d15 .num{top:35%;left:1%}
+.may .mist{z-index:4}
+@media(max-width:650px){.may .fortune{font-size:2.55cqw;padding:.8cqw .4cqw}}

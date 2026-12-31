@@ -1,0 +1,134 @@
+.december{background:#718997;color:#233952}
+.december main{background:linear-gradient(120deg,#e2edf3a6,#a3b6c490),url(assets/pulp.svg) 0 0/310px 171px,#b2c9d6;background-blend-mode:normal,soft-light,normal}
+.december h1,.december .hand,.december .index i,.december footer a,.december .week :is(:first-child,:last-child){color:#902e31}
+.december h1:after{border-color:#3c586c}
+.december #lines path{stroke:#28425c;opacity:.75}
+.december .num{color:#21344f;background:#c8dae6de;z-index:6;pointer-events:none}
+.december .photo{inset:var(--t,19%) auto auto var(--x,9%);width:var(--w,87%);height:var(--h,78%);filter:drop-shadow(1px 2px 1px #172b4142)}
+.december .photo:before{width:37%;height:14%;left:35%;background:repeating-linear-gradient(94deg,#344e62cd 0 3px,#395772da 3px 4px)}
+.december :is(#d4,#d7,#d18,#d19,#d22,#d25) .p0:before,.december #d20 .p1:before{background:linear-gradient(112deg,#fff6 23%,#fff9 33%,#8883 38%,#fffc 41%,#fff6 46%,#fff9);transform:rotate(12deg);left:49%}
+.december :is(#d6,#d16,#d23) button:before,.december .p2:before{background:repeating-linear-gradient(87deg,#a64137d7 0 3px,#89352eda 3px 4px);transform:rotate(-10deg)}
+.december .story{font-size:1.69cqw;line-height:1.24;text-align:center;padding:.52cqw .8cqw}
+.december .milk{--slip:#f4e7cb;color:#45372a}
+.december .navy{--slip:#355268;color:#fff1d4;transform:rotate(3deg)}
+.december .red{--slip:#9c4543;color:#fff1dc;transform:rotate(-3deg)}
+.december .art svg{transform:none}
+.december .workbook header{background:#c1d4e1}
+.december #d3 .photo,.december #d7 .photo,.december #d16 .photo,.december #d20 .p1{--w:65%;--h:110%;--t:5%;background:#fffcf6}
+.december :is(#d3,#d7,#d16) img,.december #d20 .p1 img,.december #d24 img{object-fit:contain}
+.december #d3 .photo{--x:17%}
+.december #d4 .photo{--w:112%;--h:94%;--t:5%}
+.december #d6 .photo{--w:116%;--x:1%;--h:111%;--t:7%}
+.december #d7 .photo{--x:24%;--w:59%;--t:15%;--h:102%;background:#009fd9}
+.december #d16 .photo{--x:-124%;--t:14%;--h:105%}
+.december #d18 .p0{--x:-181%;--w:94%}
+.december #d18 .p1{--x:-91%;--w:95%}
+.december #d18 .p2{--x:1%;--w:95%}
+.december #d19 img{object-position:50% 71%}
+.december #d20 .p1{--x:110%;--t:20%;--w:59%;--h:111%}
+.december #d23 .photo{--x:0%;--w:65%}
+.december #d23 img{object-position:50% 57%}
+.december #d24 .photo{--x:-36%;--w:118%;--h:79%;background:#161414}
+.december #d25 .p0{--x:-15%;--w:77%}
+.december #d25 .p1{--x:59%;--w:74%}
+.december #d25 .p2{--x:129%;--w:71%}
+.december #d25 .p1 img{object-position:center 25%}
+.december #d13 .num,.december #d14 .num{top:22%}
+.december #d28 .num{top:38%}
+@media(max-width:650px){
+ .december .story{font-size:2.72cqw;padding:.85cqw}
+ .december .hand{font-size:4cqw}
+ .december .photo{--t:23%;--h:72%}
+ .december #d6 .photo{--w:123%;--h:52%;--t:30%}
+ .december #d3 .photo,.december #d7 .photo,.december #d16 .photo,.december #d20 .p1{--w:94%;--h:76%;--t:21%}
+ .december #d7 .photo{--x:25%}
+ .december #d16 .photo{--x:-121%}
+ .december #d20 .p1{--x:103%}
+ .december #d4 .photo{--x:16%;--w:96%;--t:20%;--h:77%}
+ .december #d24 .photo{--h:38%;--t:38%}
+ .december #d23 .photo{--h:60%;--t:24%}
+}
+.december #d16 .photo{--x:-252%;--t:16%}
+.december #d20 .p1{--x:115%;--t:-85%;--h:106%;--w:60%}
+.december #d20 .p0{--x:0%;--w:106%;--h:78%}
+.december #d22 .photo{--x:-92%;--w:88%}
+.december #d23 .photo{--x:-108%;--w:94%}
+.december #d24 .photo{--x:-110%;--w:132%;--t:24%;--h:74%}
+.december #d25 .p0{--x:-76%;--w:87%}
+.december #d25 .p1{--x:7%;--w:82%}
+.december #d25 .p2{--x:84%;--w:114%}
+.december #d28 .num,.december #d27 .num,.december #d31 .num{top:34%}
+.december .gifts,.december .balloon-note{font-size:1.58cqw}
+.december .escape{left:43%!important}
+.december .hand{font-size:2.65cqw}
+@media(max-width:650px){
+ .december #d16 .photo{--x:-290%;--h:69%;--t:24%}
+ .december #d20 .p1{--x:107%;--w:83%;--t:-78%;--h:72%}
+ .december .loop{left:27%!important;top:44%!important;width:18%!important;font-size:2.35cqw}
+ .december .gifts,.december .balloon-note{font-size:2.37cqw}
+ .december #d24 .photo{--h:36%;--t:42%}
+ .december #d25 .p2{--h:49%;--t:30%}
+ .december #d20 .p0{--h:51%;--t:29%}
+ .december .escape{left:40%!important;top:75%!important}
+ .december .ride{top:21%!important;left:0!important;font-size:2.33cqw}
+ .december .hand{font-size:3.6cqw}
+}
+.december .ride{top:12%!important;left:1%!important;font-size:1.49cqw}
+.december .snow{top:7%!important;left:16%!important;width:9%!important}
+.december .lights{width:30%!important}
+.december #d6 .photo{--t:23%;--h:78%}
+.december #d6 img{object-position:center 53%}
+.december .balloon-note{top:13%!important;left:82%!important;width:17%!important;font-size:1.37cqw}
+.december #d3 .photo{--h:95%;--w:56%}
+.december #d16 .photo{--t:14%;--h:82%;--w:48%}
+.december #d20 .p1{--t:-85%;--h:82%;--w:40%;--x:103%}
+.december .loop{left:21%!important;top:47%!important;width:22%!important}
+.december #d13 .num,.december #d14 .num{top:7%}
+.december .gifts{font-size:1.47cqw;width:27%!important}
+.december #d27 .num,.december #d28 .num{top:59%}
+.december #d30 .num{top:42%}
+.december .skewer{left:67%!important;top:82%!important;width:10%!important}
+.december .hand{top:92%!important;left:76%!important;width:21%!important;font-size:2.25cqw}
+.december .flying{left:26%!important}
+@media(max-width:650px){
+ .december .ride{top:12%!important;left:1%!important;width:23%!important;font-size:2.23cqw}
+ .december .snow{top:9%!important;left:24%!important}
+ .december #d6 .photo{--t:27%;--h:52%}
+ .december .balloon-note{left:81%!important;top:13%!important;font-size:2.2cqw}
+ .december #d3 .photo{--w:94%;--h:69%;--t:22%}
+ .december #d16 .photo{--t:24%;--h:69%;--w:91%}
+ .december #d20 .p1{--t:-78%;--w:83%;--h:72%}
+ .december .loop{left:27%!important;top:44%!important;width:18%!important}
+ .december .gifts{font-size:2.4cqw;top:79%!important}
+ .december #d27 .num,.december #d28 .num{top:32%}
+ .december #d30 .num{top:14%}
+ .december .hand{font-size:3.4cqw;width:26%!important;left:72%!important}
+ .december .flying{top:35%!important;left:29%!important;width:14%!important;font-size:2.36cqw}
+ .december .flight{left:31%!important}
+}
+@media(min-width:651px){
+ .december #d12 .num{top:32%}
+ .december #d14 .num{left:54%;top:3%}
+ .december #d20 .p1{--x:105%}
+ .december #d6 .photo{--h:94%;--t:19%}
+ .december #d6 img{object-position:50% 66%}
+ .december #d13 .num{top:15%}
+ .december #d7 .photo{--h:86%;--w:53%;--t:15%}
+ .december .flying{top:32%!important}
+ .december .balloon-note{width:19%!important;left:80%!important;padding:.48cqw .6cqw}
+}
+@media(max-width:650px){
+ .december .ride{top:14%!important;font-size:2.48cqw;width:25%!important}
+ .december .snow{top:10%!important}
+ .december #d9 .photo{--x:4%}
+}
+.december :is(.rescue,.christmas,.matcha,.stage,.reunion){font-size:1.55cqw}
+.december #d19 .num,.december #d18 .num{top:8%}
+@media(max-width:650px){
+ .december :is(.rescue,.christmas,.matcha,.stage,.reunion){font-size:2.38cqw}
+ .december .christmas{top:79%!important}
+ .december .matcha{top:30%!important}
+ .december .rescue{left:41%!important}
+ .december .pizza{top:5%!important}
+ .december .heat{top:34%!important}
+}
