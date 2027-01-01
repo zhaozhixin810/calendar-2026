@@ -1,0 +1,58 @@
+@font-face{font-family:letterSong;src:url(assets/JanuaryLetter.woff2) format("woff2");font-display:swap}
+#wax{display:flex;align-items:center;justify-content:center;position:relative;gap:clamp(12px,3cqw,32px);width:min(100%,575px);margin:clamp(20px,3cqw,32px) auto 6px;padding:clamp(15px,2.8cqw,26px) 0 8px;-webkit-tap-highlight-color:transparent;font-family:letterSong,'Songti SC',STSong,SimSun,serif;color:#243c50}
+#wax:before{content:'';position:absolute;inset:0 0 auto;height:1px;background:repeating-linear-gradient(90deg,#3752697a 0 5px,transparent 5px 9px);transform:rotate(-.35deg)}
+.envelope{position:relative;display:grid;place-items:center;width:clamp(75px,23cqw,125px);aspect-ratio:1.6;flex:none;background:#efdfbd url(assets/pulp.svg);background-blend-mode:soft-light;box-shadow:0 2px 3px #3e2c2773;transform:rotate(-3deg);transition:transform .3s}
+.envelope:before,.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(28deg,#c19e76,#f8efd7);clip-path:polygon(0 100%,50% 21%,100% 100%)}
+.envelope:after{background:linear-gradient(173deg,#fff5dc,#d4b98f);clip-path:polygon(0 0,100% 0,52% 67%,48% 67%)}
+.resin{display:grid;place-items:center;position:relative;top:6%;width:61%;aspect-ratio:1;z-index:1;border-radius:49% 53% 47% 59%/56% 46% 56% 45%;background:radial-gradient(ellipse at 29% 8%,#ffb794,transparent 14%),conic-gradient(from 21deg,#882021,#bd4031,#5b0c15,#a72b22,#61121e,#ce5441,#882021);box-shadow:inset 1px 2px 2px #ffab7e99,inset -1px -2px 2px #530413,1px 2px 2px #2f121079;transform:rotate(-9deg)}
+.resin span{display:grid;place-items:center;width:76%;aspect-ratio:1;border-radius:52% 48% 51% 47%;background:linear-gradient(135deg,#8e191e,#bf422e 56%,#77131a);box-shadow:inset 1px 2px 3px #5e060c,0 1px 1px #f6956d,0 -1px 1px #6e1618;}
+
+.resin svg{width:96%;transform:rotate(7deg);filter:drop-shadow(0 1px 1px #590b06)}
+.finalwords{white-space:nowrap}
+
+.finalwords strong{font:clamp(16px,4.8cqw,28px)/1.3 zhuo,KaiTi,serif}
+.unseal,.foldback{background:#8b2f2d url(assets/pulp.svg);background-blend-mode:soft-light;box-shadow:0 2px 3px #35262342;color:#fff7df;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;border-radius:3px;min-height:44px;padding:0 clamp(9px,2.9cqw,18px);font:clamp(15px,4cqw,19px) letterSong,serif;letter-spacing:.025em}
+.unseal{font-family:zhuo,KaiTi,serif}
+.unseal b{font:1em system-ui;margin-left:.28em}
+#wax:hover .envelope,#wax:focus-visible .envelope{transform:translateY(-5%) rotate(-8deg)}
+@media(max-width:360px){#wax{gap:9px}.finalwords strong{font-size:15px}.unseal{font-size:14px;padding:0 7px}}
+body:has(#yearletter[open]){overflow:hidden}
+#yearletter{position:fixed;inset:0;margin:0;max-width:none;max-height:none;height:100%;width:100%;overflow:auto;overscroll-behavior:contain;background:none;padding:0 12px 5vh;scroll-padding-top:60px;color:#243c50;box-shadow:none;animation:none}
+#yearletter::backdrop{background:#192d3edb;backdrop-filter:blur(5px)}
+.letterbar{z-index:2;position:sticky;top:0;max-width:740px;margin:auto;height:56px;display:flex;justify-content:end;align-items:center;background:#2d4251;pointer-events:none}
+.letterbar button,.foldback{font:17px/1.3 letterSong,'Songti SC',STSong,SimSun,serif;min-height:44px;padding:8px 15px;pointer-events:auto}
+.letterbar:before{content:"";width:7px;height:7px;border-radius:50%;background:#c4d5dd;margin-right:auto;margin-left:16px;box-shadow:14px 0 #bd5f51,28px 0 #e9dabe}.letterbar button{color:#fff5dc;background:transparent}
+.stationery{position:relative;max-width:740px;margin:auto;--gutter:clamp(23px,7vw,84px);padding:clamp(80px,13vw,124px) var(--gutter) 36px;background:radial-gradient(ellipse at 46% 35%,#fff8e6 5%,transparent 80%),linear-gradient(94deg,#d6b98b66,transparent 8% 94%,#b18d6033),#f2e5cb;isolation:isolate;box-shadow:0 4px 22px #06192d55;font:19px/1.95 letterSong,'Songti SC',STSong,SimSun,serif;letter-spacing:.035em}
+.stationery:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:url(assets/pulp.svg) 0 0/270px 155px;opacity:.105}
+.stationery:after{content:"";position:absolute;inset:0 0 auto;height:6px;background:repeating-linear-gradient(-55deg,#92382c 0 20px,transparent 20px 39px,#344e68 39px 59px,transparent 59px 78px);opacity:.76}
+#yearletter[open] .stationery{transform-origin:50% 0;animation:unfold .55s ease-out both}
+@keyframes unfold{0%{clip-path:inset(0 0 calc(100% - 100px) 0);transform:translateY(12vh) rotate(-3deg)}100%{clip-path:inset(-24px);transform:none}}
+.postprint{position:absolute;right:6%;top:28px;width:34%;max-width:193px;color:#355066;opacity:.77;transform:rotate(-8deg)}
+.stationery p{font:inherit;letter-spacing:inherit;margin:0 0 1.05em;overflow-wrap:anywhere;line-break:strict}
+.stationery .dear,.stationery .wish{color:#8b2926;font-size:1.42em;margin-bottom:.55em}
+.stationery em,.stationery .line,.stationery .poem{color:#952f2c;font-style:normal}
+.stationery .verse{margin:0;color:#832b23;letter-spacing:.04em}
+.stationery .verse+.verse{margin-bottom:1.05em}
+/* Each crease stays inside the blank space before a new section. */
+.stationery .chapter{position:relative;margin-top:2.6em}
+.stationery .chapter::before{
+ content:"";position:absolute;pointer-events:none;
+ inset:-2.2em calc(-1 * var(--gutter)) auto;height:1.8em;
+ background:linear-gradient(180deg,transparent,#8362410d 38%,#71432424 48%,#fffc 52%,transparent);
+}
+.stationery .sign{text-align:right;margin-top:2em;color:#243e55}
+.sign:first-line{font-size:1.58em;color:#982f2e}
+.littleboat{display:block;width:48%;margin:-5.65em 0 3.3em;transform:rotate(-2deg)}
+.foldback{display:flex;margin:1.6em auto 0;min-width:112px;border:0;text-decoration:none;font-size:19px;letter-spacing:.14em}
+@media(max-width:650px){
+ #yearletter{padding-inline:8px}.stationery{font-size:clamp(16px,4.4vw,18px);letter-spacing:.025em;line-height:1.92}
+ .littleboat{margin:-5em 0 3.6em;width:49%}.postprint{width:39%;top:24px}
+}
+@media(prefers-reduced-motion:reduce){#yearletter[open] .stationery{animation:none}.envelope{transition:none}}
+
+.stationery{font-synthesis:none;color:#293e50}
+.stationery .dear,.stationery .wish{line-height:1.28}
+.stationery .poem{text-wrap:balance}
+.stationery .verse{letter-spacing:.025em}
+#yearletter{background-blend-mode:normal}
+
