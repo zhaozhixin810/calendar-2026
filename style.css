@@ -6,7 +6,7 @@
  size-adjust:132%;ascent-override:68%;descent-override:15%;line-gap-override:0%;font-display:swap;
 }
 @font-face{font-family:pen;src:url(assets/caveat.woff2)}@font-face{font-family:type;src:url(assets/special-elite.woff2)}
-*{box-sizing:border-box}body{margin:0;background:#dad3c2;color:#202d3c;font:16px zhuo,type,KaiTi,serif}main,dialog{background:#f7edd5 url(assets/january/screenprint.png) 0 0/100% 400% no-repeat;background-blend-mode:luminosity}main{width:min(100%,1060px);margin:auto;padding:2% 4% 2%;container-type:inline-size;box-shadow:0 0 25px #392e161a}
+*{box-sizing:border-box}body{margin:0;background:#dad3c2;color:#202d3c;font:16px zhuo,type,KaiTi,serif}main,dialog{background:#f7edd5 url(assets/january/screenprint.webp) 0 0/100% 400% no-repeat;background-blend-mode:luminosity}main{width:min(100%,1060px);margin:auto;padding:2% 4% 2%;container-type:inline-size;box-shadow:0 0 25px #392e161a}
 header,footer,nav{display:flex;justify-content:space-between;align-items:center}header{padding:0 1% 2%}p{margin:0;font:clamp(14px,2cqw,21px) zhuo,KaiTi;letter-spacing:.14em}
 h1{font:12cqw/.86 pen;margin:0 0 1cqw;color:#244a72;transform:rotate(-6deg);position:relative}h1:after{content:"";position:absolute;bottom:-9%;left:7%;width:94%;height:9%;border-top:.36cqw solid #b6462c;border-radius:50%;transform:rotate(3deg)}
 .index{text-align:right;font-size:clamp(14px,2.2cqw,22px)}i{color:#ba422b}button{color:inherit;font:inherit;cursor:pointer;border:none;background:none;padding:0}#read{display:block;margin-top:1.2em;border-bottom:1px dashed;font:clamp(13px,1.7cqw,18px) zhuo,KaiTi}

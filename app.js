@@ -100,7 +100,7 @@ for(let d=1-startColumn;d<=monthLength;d++){
 function art(x,y,w,cls,html){
  const a=document.createElement('div');a.className='art '+cls;Object.assign(a.style,{left:x+'%',top:y+'%',width:w+'%'});a.innerHTML=html;$('#month').append(a);return a
 }
-const print=multi?null:art(30,2,18,'print','<small>日期 · DATE<br>2026.01.01</small><img src="'+root+'screenprint.png" alt="游戏手册丝印插画"><b>JAN<br> 26</b>')
+const print=multi?null:art(30,2,18,'print','<small>日期 · DATE<br>2026.01.01</small><img src="'+root+'screenprint.webp" alt="游戏手册丝印插画"><b>JAN<br> 26</b>')
 function tear(el){
  let points=['0 0','100% 0']
  for(let i=400;i>=0;i--)points.push(i/4+'% '+(96+Math.sin(i/32)*1.2+Math.sin(i/8)*.6+rand()*2.5)+'%')
@@ -165,7 +165,7 @@ const visitor=(()=>{
  try{key=localStorage.getItem('calendar2026-id')||key;localStorage.setItem('calendar2026-id',key)}catch{}
  return key
 })()
-const endpoint='https://calendar-notes-810-j6rk.cuddlywave4097.chatgpt.site/notes?day='
+const endpoint='/notes?day='
 const selectedDay=()=> '2026-'+monthNo+'-'+pad(days[current])
 let generation=0, busy=false, reading=false, choice='',timer
 function render({notes,counts}){
