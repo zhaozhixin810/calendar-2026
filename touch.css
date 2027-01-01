@@ -25,3 +25,14 @@
  .feb #d19 .p0{left:-5%;width:65%}
 }
 @media(max-width:365px){.feb #d18 .photo{left:17%;right:3%}}
+
+.guesthead{margin-top:16px;display:flex;justify-content:space-between;align-items:center;font-size:15px}
+#refresh,#memories button{min-height:36px;text-decoration:underline;padding:4px 8px;font-size:14px}
+#nickname{font:inherit;width:100%;background:transparent;color:inherit;border:none;border-bottom:1px dashed #857458;margin:6px 0;padding:8px 2px;font-size:16px}
+#reactions{justify-content:space-between;gap:3px}
+#reactions button{min-width:40px;min-height:44px;padding:3px;display:grid;place-items:center}
+#reactions small{font:13px system-ui}
+#memories{max-height:210px}
+#memories blockquote{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0;padding:8px 12px}
+#memories button{margin-left:6px}
+.actions{gap:5px}#save{white-space:nowrap;min-height:42px}

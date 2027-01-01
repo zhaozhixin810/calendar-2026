@@ -12,10 +12,10 @@
 </main>
 <dialog aria-labelledby="title"><button id="close" aria-label="关闭">×</button>
 <div class="detail"><div><div id="media"></div><div id="album" hidden><button id="backPhoto" aria-label="上一张">←</button><span id="counter"></span><button id="morePhoto" aria-label="下一张">→</button></div></div><section><small id="date"></small><h2 id="title"></h2>
-<div id="reactions" aria-label="给这一天一个表情"></div>
+<div class="guesthead">公开留言与表情 · 无需登录<button id="refresh" type="button">刷新 ↻</button></div><div id="reactions" aria-label="给这一天一个表情"></div>
 <div id="memories"></div>
-<form><label for="note"></label><textarea id="note" rows="2" maxlength="400" placeholder="我还记得……"></textarea>
-<div class="actions"><small>仅保存在此浏览器</small><button id="save">贴上回忆 ↗</button></div></form>
+<form><label for="note"></label><input id="nickname" maxlength="18" aria-label="昵称（选填）" autocomplete="off" placeholder="昵称（选填，留空匿名）"><textarea id="note" rows="2" maxlength="400" placeholder="我还记得……"></textarea>
+<div class="actions"><small>所有人可见，请勿填写隐私</small><button id="save">公开发送 ↗</button></div></form>
 <output role="status"></output><nav><button id="prev">← 上一篇</button><button id="next">下一篇 →</button></nav></section></div></dialog>
 <script src="february.js"></script><script src="march.js"></script><script src="april.js"></script><script src="may.js"></script><script src="june.js"></script><script src="july.js"></script><script src="august.js"></script><script src="september.js"></script><script src="october.js"></script><script src="november.js"></script><script src="december.js"></script><script src="app.js"></script></html>
 

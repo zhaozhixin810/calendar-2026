@@ -158,47 +158,92 @@ else if(may)decorateMay()
 else if(april)decorateApril()
 else if(march)decorateMarch()
 else decorateFebruary()
-const dialog=$('dialog'),note=$('#note'),cache={},drafts={}
+const dialog=$('dialog'),note=$('#note'),drafts={}
 let current=0
-function record(){
- const key=storagePrefix+days[current]
- if(!cache[key]){
-  try{cache[key]=JSON.parse(localStorage.getItem(key))}catch{}
-  cache[key]??={notes:[],emoji:''}
+const visitor=(()=>{
+ let key=Array.from(crypto.getRandomValues(new Uint8Array(32)),v=>v.toString(16).padStart(2,'0')).join('')
+ try{key=localStorage.getItem('calendar2026-id')||key;localStorage.setItem('calendar2026-id',key)}catch{}
+ return key
+})()
+const endpoint='https://calendar-notes-810-j6rk.cuddlywave4097.chatgpt.site/notes?day='
+const selectedDay=()=> '2026-'+monthNo+'-'+pad(days[current])
+let generation=0, busy=false, reading=false, choice='',timer
+function render({notes,counts}){
+ choice=counts.find(row=>row.own)?.emoji||''
+ for(const btn of $('#reactions').children){
+  const count=counts.find(r=>r.emoji===btn.dataset.emoji)?.n||0
+  btn.setAttribute('aria-pressed',btn.dataset.emoji===choice)
+  btn.lastChild.textContent=count||''
  }
- return cache[key]
-}
-function commit(){
- try{localStorage.setItem(storagePrefix+days[current],JSON.stringify(record()));$('output').textContent=''}
- catch{$('output').textContent='仅本次打开有效'}
- render()
-}
-function render(){
- const data=record()
- $('#reactions').replaceChildren()
- for(const emoji of ['❤️','🥹','😂','🫶','🤩']){
-  const btn=document.createElement('button')
-  btn.textContent=emoji
-  btn.setAttribute('aria-pressed',data.emoji===emoji)
-  btn.onclick=()=>{data.emoji=data.emoji===emoji?'':emoji;commit()}
-  $('#reactions').append(btn)
+ const box=$('#memories')
+ const scroll=box.scrollTop
+ box.replaceChildren()
+ for(const row of notes){
+  const msg=document.createElement('blockquote'),author=document.createElement('strong')
+  author.textContent=row.name||'匿名'
+  msg.append(author)
+  if(row.own){
+   const remove=document.createElement('button')
+   remove.textContent='撤回'
+   remove.onclick=()=>{if(confirm('撤回这条公开留言？'))sync({action:'remove',id:row.id})}
+   msg.append(remove)
+  }
+  msg.append(document.createElement('br'),document.createTextNode(row.body))
+  box.append(msg)
  }
- $('#memories').replaceChildren()
- for(const text of data.notes){
-  const msg=document.createElement('blockquote')
-  msg.textContent=text
-  $('#memories').append(msg)
+ box.scrollTop=scroll
+}
+async function sync(payload={action:'read'}){
+ const write=payload.action!=='read'
+ if(busy||(!write&&reading))return
+ const gen=++generation,day=selectedDay(),index=current
+ const abort=new AbortController(),timeout=setTimeout(()=>abort.abort(),10000)
+ busy=write;reading=!write
+ const status=$('output')
+ if(write)status.textContent='正在提交…'
+ try{
+  const response=await fetch(endpoint+day,{method:'POST',credentials:'omit',headers:{'Content-Type':'text/plain'},body:JSON.stringify({key:visitor,...payload}),signal:abort.signal})
+  if(!response.ok)throw Error(response.status)
+  const data=await response.json()
+  if(payload.action==='post'&&drafts[index]?.trim()===payload.body){
+   drafts[index]=''
+   if(current===index)note.value=''
+  }
+  if(gen!==generation)return
+  render(data)
+  if(payload.action==='post')$('#memories').scrollTop=0
+  status.textContent=payload.action==='post'?'已公开贴上':''
+ }catch(e){
+  if(gen===generation)status.textContent=e.message==='429'?'请等 5 秒再发一条':write?'未能确认提交结果，请刷新查看。':'留言暂时连不上，照片可以继续看。'
+ }finally{
+  clearTimeout(timeout)
+  if(gen===generation){busy=reading=false}
  }
 }
+for(const emoji of ['❤️','🥹','😂','🫶','🤩']){
+ const btn=document.createElement('button')
+ btn.dataset.emoji=emoji
+ btn.append(emoji,document.createElement('small'))
+ btn.onclick=()=>sync({action:'react',emoji:choice===emoji?'':emoji})
+ $('#reactions').append(btn)
+}
+function loadNotes(){
+ clearInterval(timer)
+ busy=reading=false
+ render({notes:[],counts:[]})
+ $('output').textContent='正在读留言…'
+ sync()
+ timer=setInterval(()=>{if(!document.hidden&&dialog.open)sync()},30000)
+}
+dialog.addEventListener('close',()=>clearInterval(timer))
+$('#refresh').onclick=()=>sync()
 note.oninput=()=>drafts[current]=note.value
 $('form').onsubmit=e=>{
  e.preventDefault()
  if(!note.value.trim()){note.focus();return}
- record().notes.push(note.value.trim())
- drafts[current]=note.value=''
- commit()
- $('#memories').scrollTop=$('#memories').scrollHeight
+ sync({action:'post',name:$('#nickname').value.trim(),body:note.value.trim(),id:crypto.randomUUID()})
 }
+
 let position=0
 function showPhoto(index){
  const d=days[current],group=shots(d)
@@ -228,9 +273,8 @@ function openDay(i,j=0){
  $('#date').textContent='2026 / '+monthNo+' / '+pad(d)
 
  note.value=drafts[current]||''
- render()
+ loadNotes()
  dialog.scrollTop=0
- $('output').textContent=''
  if(!dialog.open)dialog.showModal()
 
 }
